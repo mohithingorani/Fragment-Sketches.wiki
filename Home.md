@@ -7,3 +7,7 @@ earlier this year i worked on a series of renders using GLSL.Fragemen served to 
 ![](https://github.com/mohithingorani/Fragment-Sketches/blob/master/Images/ConcentriCircles1.png)
 ![](https://github.com/mohithingorani/Fragment-Sketches/blob/master/Images/colorwheel.png)
 ![](https://github.com/mohithingorani/Fragment-Sketches/blob/master/Images/whiteringsforcard.png)
+
+Videos available on youtube channel:
+[here](https://www.youtube.com/channel/UCVWDqyXdLxuQQ1A2a2zoZgQ)
+ 
